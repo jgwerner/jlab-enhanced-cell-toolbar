@@ -5,5 +5,5 @@ node_modules/
 .ipynb_checkpoints
 *.tsbuildinfo
 *.log
-.vscode/
 jlab_enhanced_cell_toolbar/labextension/
+config.bat
