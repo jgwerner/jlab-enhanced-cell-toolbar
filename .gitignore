@@ -5,7 +5,6 @@ node_modules/
 .ipynb_checkpoints
 *.tsbuildinfo
 *.log
-.vscode/
 jlab_enhanced_cell_toolbar/labextension
 
 # Created by https://www.gitignore.io/api/python
@@ -112,3 +111,4 @@ dmypy.json
 
 # OSX files
 .DS_Store
+config.bat
